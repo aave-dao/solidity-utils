@@ -27,12 +27,11 @@ As ZkSync network requires the use of a [forked](https://github.com/matter-labs/
 as expected.
 
 - Contracts specific for ZkSync network can be found [here](src-zksync)
-- Tests specific for ZkSync network can be found [here](test-zksync)
 
-To build and test the contracts use `FOUNDRY_PROFILE=zksync` and the flag `--zksync`
+To build the contracts use `FOUNDRY_PROFILE=zksync` and the flag `--zksync`
 
 - Example:
 
 ```solidity
-FOUNDRY_PROFILE=zksync forge test -vvv --zksync
+FOUNDRY_PROFILE=zksync forge build --zksync
 ```
