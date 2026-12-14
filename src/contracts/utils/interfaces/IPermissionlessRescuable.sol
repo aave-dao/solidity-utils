@@ -10,14 +10,14 @@ import {IRescuableBase} from './IRescuableBase.sol';
  */
 interface IPermissionlessRescuable is IRescuableBase {
   /**
-   * @notice method called to rescue tokens sent erroneously to the contract. Only callable by owner
+   * @notice method called to rescue tokens sent erroneously to the contract
    * @param erc20Token address of the token to rescue
    * @param amount of tokens to rescue
    */
   function emergencyTokenTransfer(address erc20Token, uint256 amount) external;
 
   /**
-   * @notice method called to rescue ether sent erroneously to the contract. Only callable by owner
+   * @notice method called to rescue ether sent erroneously to the contract
    * @param amount of eth to rescue
    */
   function emergencyEtherTransfer(uint256 amount) external;
